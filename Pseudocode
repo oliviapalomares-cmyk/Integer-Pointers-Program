@@ -1,0 +1,32 @@
+START
+
+Declare three integer variables: number1, number2, number3
+
+Ask the user to enter the first integer
+Store the input in number1
+
+Ask the user to enter the second integer
+Store the input in number2
+
+Ask the user to enter the third integer
+Store the input in number3
+
+Create three integer pointers using dynamic memory
+
+Store number1 in the memory pointed to by pointer1
+Store number2 in the memory pointed to by pointer2
+Store number3 in the memory pointed to by pointer3
+
+Display the values of number1, number2, and number3
+
+Display the values stored through pointer1, pointer2, and pointer3
+
+Display the memory addresses of the three pointers
+
+Use delete to release the dynamically allocated memory
+
+Set the pointers to nullptr
+
+Display a message indicating that the dynamic memory was released
+
+END
